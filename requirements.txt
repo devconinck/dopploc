@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+pyarrow
+matplotlib
+requests
+numba
+pytest
